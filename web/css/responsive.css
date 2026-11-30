@@ -1,0 +1,396 @@
+
+/* ============================================
+   DATA STRUCTURES VISUALIZER
+   RESPONSIVE DESIGN
+   ============================================ */
+
+
+/* ============================================
+   LARGE SCREENS
+   ============================================ */
+
+@media (min-width: 1600px) {
+
+    #app-main {
+        grid-template-columns:
+            var(--sidebar-width)
+            minmax(0, 1fr)
+            var(--inspector-width);
+
+        gap: var(--spacing-5);
+        padding: var(--spacing-5);
+    }
+
+    #visualization-container {
+        padding: var(--spacing-8);
+    }
+
+    .visualization-canvas {
+        min-height: 360px;
+    }
+
+}
+
+
+/* ============================================
+   LAPTOP SCREENS
+   ============================================ */
+
+@media (max-width: 1200px) {
+
+    #app-main {
+        grid-template-columns:
+            220px
+            minmax(0, 1fr);
+    }
+
+    #app-inspector {
+        display: none;
+    }
+
+    #visualization-container {
+        padding: var(--spacing-5);
+    }
+
+    .card {
+        padding: var(--spacing-4);
+    }
+
+}
+
+
+/* ============================================
+   TABLETS
+   ============================================ */
+
+@media (max-width: 992px) {
+
+    :root {
+        --sidebar-width: 200px;
+    }
+
+    #app-main {
+        grid-template-columns:
+            var(--sidebar-width)
+            minmax(0, 1fr);
+
+        gap: var(--spacing-3);
+        padding: var(--spacing-3);
+    }
+
+    #app-header {
+        padding-inline: var(--spacing-4);
+    }
+
+    #app-sidebar {
+        padding: var(--spacing-4);
+    }
+
+    #visualization-container {
+        padding: var(--spacing-4);
+    }
+
+    .visualization-header {
+        flex-wrap: wrap;
+    }
+
+    .visualization-title {
+        font-size: var(--font-size-lg);
+    }
+
+    .visualization-canvas {
+        padding: var(--spacing-4);
+    }
+
+}
+
+
+/* ============================================
+   SMALL TABLETS AND LARGE PHONES
+   ============================================ */
+
+@media (max-width: 768px) {
+
+    #app {
+        min-height: 100vh;
+        min-height: 100dvh;
+
+        overflow: visible;
+    }
+
+    #app-header {
+        height: auto;
+        min-height: var(--header-height);
+
+        padding: var(--spacing-3) var(--spacing-4);
+    }
+
+    #app-main {
+        display: flex;
+        flex-direction: column;
+
+        flex: 1;
+        min-height: 0;
+
+        padding: var(--spacing-3);
+        gap: var(--spacing-3);
+
+        overflow: visible;
+    }
+
+    #app-sidebar,
+    #app-inspector {
+        display: none;
+    }
+
+    #visualization-container {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+
+        padding: var(--spacing-4);
+
+        overflow: visible;
+    }
+
+    #app-footer {
+        flex-wrap: wrap;
+
+        gap: var(--spacing-2);
+
+        padding: var(--spacing-3) var(--spacing-4);
+    }
+
+
+    /* Visualization */
+
+    .visualization {
+        min-height: 100%;
+        gap: var(--spacing-4);
+    }
+
+    .visualization-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .visualization-canvas {
+        min-height: 240px;
+
+        padding: var(--spacing-4);
+    }
+
+    .visualization-elements,
+    .array-elements,
+    .linked-list-elements,
+    .queue-elements {
+        justify-content: flex-start;
+    }
+
+    .visualization-elements,
+    .linked-list-elements,
+    .queue-elements {
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+
+    /* Cards and panels */
+
+    .card {
+        padding: var(--spacing-4);
+    }
+
+    .panel-header,
+    .panel-body {
+        padding: var(--spacing-4);
+    }
+
+
+    /* Buttons */
+
+    .btn-lg {
+        min-height: 42px;
+
+        padding-inline: var(--spacing-4);
+    }
+
+}
+
+
+/* ============================================
+   SMALL SMARTPHONES
+   ============================================ */
+
+@media (max-width: 480px) {
+
+    #app-header {
+        padding-inline: var(--spacing-3);
+    }
+
+    #visualization-container {
+        padding: var(--spacing-3);
+    }
+
+    #app-footer {
+        padding-inline: var(--spacing-3);
+    }
+
+
+    /* Typography */
+
+    .visualization-title {
+        font-size: var(--font-size-lg);
+    }
+
+    .visualization-description {
+        font-size: var(--font-size-xs);
+    }
+
+
+    /* Visualization canvas */
+
+    .visualization-canvas {
+        min-height: 210px;
+
+        padding: var(--spacing-3);
+    }
+
+
+    /* Dynamic Array */
+
+    .array-cell {
+        width: 42px;
+        height: 42px;
+    }
+
+    .array-elements {
+        gap: var(--spacing-2);
+    }
+
+
+    /* Linked List */
+
+    .linked-list-elements {
+        gap: var(--spacing-1);
+    }
+
+    .list-node-value {
+        min-width: 38px;
+
+        padding: var(--spacing-2);
+
+        font-size: var(--font-size-sm);
+    }
+
+    .list-node-pointer {
+        width: 20px;
+    }
+
+    .list-connector {
+        min-width: 20px;
+
+        font-size: var(--font-size-base);
+    }
+
+
+    /* Stack */
+
+    .stack-element {
+        width: 140px;
+        min-height: 42px;
+    }
+
+
+    /* Queue */
+
+    .queue-element {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    /* Forms */
+
+    .form-input,
+    .form-select {
+        min-height: 42px;
+    }
+
+
+    /* Buttons */
+
+    .btn {
+        white-space: normal;
+    }
+
+}
+
+
+/* ============================================
+   VERY SMALL SCREENS
+   ============================================ */
+
+@media (max-width: 360px) {
+
+    #app-main {
+        padding: var(--spacing-2);
+    }
+
+    #visualization-container {
+        padding: var(--spacing-2);
+    }
+
+    .visualization-canvas {
+        padding: var(--spacing-2);
+    }
+
+    .array-cell,
+    .queue-element {
+        width: 36px;
+        height: 36px;
+
+        font-size: var(--font-size-sm);
+    }
+
+    .stack-element {
+        width: 120px;
+    }
+
+}
+
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* ============================================
+   LANDSCAPE MOBILE DEVICES
+   ============================================ */
+
+@media (max-height: 500px) and (max-width: 900px) {
+
+    #app-header {
+        min-height: 56px;
+        height: 56px;
+    }
+
+    .visualization-canvas {
+        min-height: 180px;
+    }
+
+}

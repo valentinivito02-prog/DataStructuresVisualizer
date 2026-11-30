@@ -1,0 +1,239 @@
+
+/* ============================================
+   DATA STRUCTURES VISUALIZER
+   CSS RESET
+   ============================================ */
+
+/* ============================================
+   BOX MODEL
+   ============================================ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ============================================
+   DOCUMENT
+   ============================================ */
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-primary);
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font: inherit;
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+strong,
+b {
+    font-weight: var(--font-weight-bold);
+}
+
+small {
+    font-size: var(--font-size-sm);
+}
+
+code,
+pre,
+kbd,
+samp {
+    font-family: var(--font-family-monospace);
+}
+
+pre {
+    overflow-x: auto;
+}
+
+
+/* ============================================
+   LISTS
+   ============================================ */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* ============================================
+   LINKS
+   ============================================ */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 3px;
+}
+
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+
+button {
+    border: none;
+    background: none;
+
+    font: inherit;
+    color: inherit;
+
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+input,
+textarea {
+    min-width: 0;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button,
+input,
+textarea,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
+}
+
+
+/* ============================================
+   MEDIA ELEMENTS
+   ============================================ */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+
+/* ============================================
+   TABLES
+   ============================================ */
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--color-border-primary);
+}
+
+
+/* ============================================
+   HIDDEN ELEMENTS
+   ============================================ */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+:focus:not(:focus-visible) {
+    outline: none;
+}
+
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
